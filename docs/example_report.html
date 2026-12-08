@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Scene Doctor - product_shot.blend</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;background:#111214;color:#e8e8ea;margin:0;padding:40px}
+.wrap{max-width:980px;margin:auto}
+h1{font-size:28px;margin:0 0 4px} .muted{color:#8b8d98}
+.top{display:flex;gap:24px;align-items:center;margin:28px 0}
+.score{font-size:64px;font-weight:700;color:#e5484d;line-height:1}
+.pill{padding:6px 12px;border-radius:999px;background:#1c1d21}
+table{width:100%;border-collapse:collapse;background:#18191c;border-radius:12px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #26272b;text-align:left;vertical-align:top}
+th{color:#8b8d98;font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.sev{font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;color:#111}
+</style></head><body><div class="wrap">
+<h1>Scene Doctor</h1><div class="muted">product_shot.blend · scene “Scene” ·
+profile ALL · 2026-12-08 01:14 · Blender 5.3.0</div>
+<div class="top"><div class="score">7</div><div>
+<span class="pill">3 errors</span> <span class="pill">9 warnings</span>
+<span class="pill">3 notes</span></div></div>
+<table><tr><th>Severity</th><th>Issue</th><th>Auto-fix</th></tr>
+<tr><td><span class='sev' style='background:#e5484d'>ERROR</span></td><td>1 image(s) point to files that do not exist: gone</td><td></td></tr>
+<tr><td><span class='sev' style='background:#e5484d'>ERROR</span></td><td>1 object(s) have negative scale (inverted normals in engines and on the web): Cube</td><td>yes</td></tr>
+<tr><td><span class='sev' style='background:#e5484d'>ERROR</span></td><td>The scene has no active camera</td><td></td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>1 object(s) have unapplied scale (bevels, physics and UVs behave oddly): Cylinder</td><td>yes</td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>2 n-gon(s) in 1 object(s); engines triangulate them unpredictably: Cylinder (2)</td><td></td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>Loose vertices or edges in 1 object(s): Cylinder</td><td>yes</td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>1 object(s) sit exactly on top of an identical copy (z-fighting, double cost): Plane.001</td><td></td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>Roughness/normal/metal maps read as sRGB (wrong shading): rough</td><td>yes</td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>Empty material slots (render pink or grey): Cube</td><td>yes</td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>Hidden in the viewport but WILL render: Plane</td><td></td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>Resolution is at 50%: the final frames will be smaller than set</td><td>yes</td></tr>
+<tr><td><span class='sev' style='background:#f5a524'>WARNING</span></td><td>Output path is the default &#x27;/tmp/&#x27;: animation frames may be lost</td><td></td></tr>
+<tr><td><span class='sev' style='background:#3e9bff'>INFO</span></td><td>3 mesh(es) without any material: Cylinder, Plane, Plane.001</td><td></td></tr>
+<tr><td><span class='sev' style='background:#3e9bff'>INFO</span></td><td>1 unused data-block(s) bloat the file</td><td>yes</td></tr>
+<tr><td><span class='sev' style='background:#3e9bff'>INFO</span></td><td>Default names make the hierarchy unreadable downstream: Cube, Cylinder, Plane, Plane.001, Material</td><td></td></tr>
+</table></div></body></html>

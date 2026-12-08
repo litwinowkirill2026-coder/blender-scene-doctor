@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "scene_doctor"
+version = "1.0.0"
+name = "Scene Doctor"
+tagline = "Pre-flight check for renders and exports with one-click fixes"
+maintainer = "Kirill Litvinov"
+type = "add-on"
+website = "https://github.com/litwinowkirill2026-coder/blender-scene-doctor"
+
+tags = ["Scene", "Render", "Import-Export"]
+
+blender_version_min = "4.4.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Kirill Litvinov"]
+
+[permissions]
+files = "Save the HTML report next to the .blend file"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/tests/", "/docs/", "*.zip", "/.github/"]
