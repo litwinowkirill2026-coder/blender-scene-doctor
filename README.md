@@ -1,5 +1,7 @@
 # Scene Doctor
 
+[![CI](https://github.com/litwinowkirill2026-coder/blender-scene-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/litwinowkirill2026-coder/blender-scene-doctor/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/litwinowkirill2026-coder/blender-scene-doctor)](https://github.com/litwinowkirill2026-coder/blender-scene-doctor/releases/latest) ![Blender 4.4+](https://img.shields.io/badge/Blender-4.4%2B-orange)
+
 **A pre-flight check for renders and exports: a 0–100 health score, plain-language issues, one-click fixes and a shareable HTML report.**
 
 | Before | After *Fix All* |
@@ -39,7 +41,7 @@ Colour-space detection follows the node graph: it looks at which socket each ima
 
 ## Install
 
-Blender 4.4 or newer (tested on 5.3). *Edit → Preferences → Get Extensions → ⌄ → Install from Disk…*
+Blender 4.4 or newer (tested on 5.3). Download the ZIP from [Releases](../../releases/latest), then *Edit → Preferences → Get Extensions → ⌄ → Install from Disk…*
 
 ## Usage
 
